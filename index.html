@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razzoqov Javohir</title>
+    <link href="./css/bootstrap.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <h1 class="text-center fw-bold display-1">Application Form</h1>
+    <br><br>
+    <div class="container">
+
+
+        <div class="mb-5">
+            <h5 class="mb-4 text-secondary">General Questions</h5>
+
+            <div class="row mb-3">
+                <div class="col-md-3">
+                    <label class="form-label">Proposed Insured's Name:</label>
+                    <small class="text-muted d-block">(Please use capital letters)</small>
+                </div>
+                <div class="col-md-9">
+
+                </div>
+            </div>
+
+            <div class="row mb-3 align-items-center">
+                <div class="col-md-4">
+                    <span>Birth Date: </span>
+                    <input type="text" class="form-underline w-40px">
+                    <span>/</span>
+                    <input type="text" class="form-underline w-40px">
+                    <span>/</span>
+                    <input type="text" class="form-underline w-60px">
+                </div>
+                <div class="col-md-4">
+                    <span class="me-2">Gender:</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="male">
+                        <label class="form-check-label" for="male">Male</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender" id="female">
+                        <label class="form-check-label" for="female">Female</label>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <span>Passport no: </span>
+                    <input type="text" class="form-underline w-150px">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <span>Address: </span>
+                <input type="text" class="form-underline w-75">
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <span>Phone Number: </span>
+                    <input type="text" class="form-underline w-60pct">
+                </div>
+                <div class="col-md-6">
+                    <span>Email Address: </span>
+                    <input type="text" class="form-underline w-60pct">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <span>ID Number: </span>
+                    <input type="text" class="form-underline w-65pct">
+                </div>
+                <div class="col-md-6">
+                    <span>Social Security Number: </span>
+                    <input type="text" class="form-underline w-50pct">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <span class="me-3">Status:</span>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="status" id="single">
+                    <label class="form-check-label" for="single">Single</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="status" id="married">
+                    <label class="form-check-label" for="married">Married</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="status" id="divorced">
+                    <label class="form-check-label" for="divorced">Divorced</label>
+                </div>
+                <span class="text-muted">Others</span>
+            </div>
+
+            <div class="row mb-3 align-items-center">
+                <div class="col-md-6">
+                    <span>Occupation: </span>
+                    <input type="text" class="form-underline w-60pct">
+                </div>
+                <div class="col-md-6">
+                    <span class="me-2">Are you a retiree?</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="retiree" id="yesRetiree">
+                        <label class="form-check-label" for="yesRetiree">Yes</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="retiree" id="noRetiree">
+                        <label class="form-check-label" for="noRetiree">No</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="mb-5">
+            <h5 class="mb-4 text-secondary">Personal Details</h5>
+
+            <div class="mb-3">
+                <span>Name of Beneficiary : </span>
+                <input type="text" class="form-control d-inline-block border border-dark w-70pct">
+            </div>
+
+            <div class="mb-4">
+                <span>Bank Account : (or ID number for confirmation only ) </span>
+                <input type="text" class="form-control d-inline-block border border-dark w-60pct">
+            </div>
+
+            <div class="mb-4">
+                <div class="mb-1">Name and Address of beneficiary's bank :</div>
+                <div class="border border-dark w-100 p-2 mb-0 h-35px"></div>
+                <div class="border border-dark w-100 p-2 h-35px border-top-none"></div>
+            </div>
+
+            <div class="border border-dark mb-4">
+                <div class="row g-0">
+                    <div class="col-md-4 p-3 border-end border-dark">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Employee:</span>
+                            <div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="employee" id="empYes">
+                                    <label class="form-check-label" for="empYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="employee" id="empNo">
+                                    <label class="form-check-label" for="empNo">No</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div>Plan Choice:</div>
+                    </div>
+                    <div class="col-md-4 p-3 border-end border-dark">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Spouse:</span>
+                            <div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="spouse" id="spouseYes">
+                                    <label class="form-check-label" for="spouseYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="spouse" id="spouseNo">
+                                    <label class="form-check-label" for="spouseNo">No</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div>Plan Choice:</div>
+                    </div>
+                    <div class="col-md-4 p-3">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Children:</span>
+                            <div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="children" id="childYes">
+                                    <label class="form-check-label" for="childYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="children" id="childNo">
+                                    <label class="form-check-label" for="childNo">No</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div>Plan Choice:</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                    <div class="bg-light p-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="rounded-circle border border-dark bg-white me-2 circle-18"></div>
+                            <h6 class="fw-bold mb-0">PLAN A</h6>
+                        </div>
+                        <div class="ps-4 small text-muted">
+                            Starting from $25 per week**<br>
+                            (prices excl. VAT, activation fees apply)<br>
+                            See more details on page 17
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="bg-light p-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="rounded-circle border border-dark bg-white me-2 circle-18"></div>
+                            <h6 class="fw-bold mb-0">PLAN B <span class="text-danger fw-normal">JOIN NOW !</span></h6>
+                        </div>
+                        <div class="ps-4 small text-muted">
+                            Starting from THB $21 per week **<br>
+                            (prices excl. VAT.)<br>
+                            See more details on page 17
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="mb-5">
+            <h5 class="mb-4 text-secondary">The Policy</h5>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <span>Units </span>
+                    <input type="text" class="form-underline w-70pct">
+                </div>
+                <div class="col-md-6">
+                    <span>Annual Premium: </span>
+                    <input type="text" class="form-underline w-60pct">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <span class="me-3">Payment Mode:</span>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="payment" id="annual">
+                    <label class="form-check-label" for="annual">Annual</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="payment" id="semi">
+                    <label class="form-check-label" for="semi">Semi-Annual</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="payment" id="monthly">
+                    <label class="form-check-label" for="monthly">Monthly PAT (complete PAT card)</label>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <span>Cash with Application: $ </span>
+                <input type="text" class="form-underline w-60pct">
+            </div>
+
+            <div class="mb-3">
+                <span>Planned modal premium: $ </span>
+                <input type="text" class="form-underline w-60pct">
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="bg-light p-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="fw-bold mb-2">Terms & Conditions</div>
+                    <p class="small text-muted">
+                        Improvement should be measured regularly and assessed in order for you to know what's beneficial
+                        and what is not. This will help you set new targets.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-2">Signature:</div>
+                    <div class="bg-white border border-dark p-2 mb-3 h-50px">
+                        <span class="text-muted">x</span>
+                    </div>
+                    <div>
+                        <span>Date: </span>
+                        <input type="text" class="form-underline" style="width: 70%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
